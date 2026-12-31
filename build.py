@@ -9,7 +9,7 @@ import re
 import shutil
 
 OWNER = "[RESPONSABLE]"
-EMAIL = "[CORREO]"
+EMAIL = "hola.bebaapp@gmail.com"
 URL = "https://beba-app.github.io"
 
 ROOT = pathlib.Path(__file__).parent
