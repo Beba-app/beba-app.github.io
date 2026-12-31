@@ -12,7 +12,7 @@ Beba guarda información sobre tu bebé, y eso merece cuidado. Aquí te contamos
 - Tu bebé: nombre, fecha de nacimiento, foto y, si lo indicas, si es niña o niño.
 - Lo que apuntas: sueño, tomas y comidas, pañales, baños, medicinas, temperatura, peso y medidas, con sus notas. Parte de esto son datos de salud.
 - Tus recuerdos: fotos, vídeos, títulos, textos y fechas.
-- Quién lo cuida: el nombre con el que te ven las demás personas que cuidan al bebé, y quién ha apuntado cada cosa.
+- Quién lo cuida: tu nombre y, si los añades, tu foto de perfil y tu rol con el bebé, como «mamá» o «tío», que ven las demás personas que lo cuidan. También quién ha apuntado cada cosa.
 - Datos técnicos: al conectarse, los servidores registran la dirección IP, la hora y los errores. También guardamos qué versión de la app usas en cada móvil y cuándo la abriste por última vez.
 - Errores de la app: si algo falla, recibimos qué ha fallado, la versión, el modelo de móvil y su sistema, los últimos pasos de la app y un identificador de tu cuenta, para poder ayudarte. No incluye tu correo, los nombres ni lo que apuntas.
 
@@ -46,9 +46,9 @@ Según cómo tengas configurado Android, la copia de seguridad de tu cuenta de G
 
 ## Cuánto tiempo los guardamos
 
-Mientras tengas la cuenta. Puedes borrar registros y recuerdos cuando quieras desde la app. También puedes eliminar tu cuenta en Ajustes, «Mi cuenta»: se borran al momento tu cuenta y los bebés que solo cuidas tú, con sus registros, fotos y vídeos. Si nos lo pides por correo, lo haremos en el plazo máximo de un mes. Solo conservamos lo que la ley nos obligue.
+Mientras tengas la cuenta. Puedes borrar registros y recuerdos cuando quieras desde la app. También puedes eliminar tu cuenta en Ajustes, «Eliminar cuenta»: se borran al momento tu cuenta, tu foto de perfil y los bebés que solo cuidas tú, con sus registros, fotos y vídeos. Si nos lo pides por correo, lo haremos en el plazo máximo de un mes. Solo conservamos lo que la ley nos obligue.
 
-Si compartes el cuidado de un bebé que ha dado de alta otra persona, al eliminar tu cuenta sus registros se quedan, pero sin tu nombre. Si lo diste de alta tú, eliges si se lo queda otra de las personas que lo cuidan o se borra para todas.
+Si compartes el cuidado de un bebé que ha dado de alta otra persona, al eliminar tu cuenta sus registros se quedan, pero sin tu nombre ni tu foto. Si lo diste de alta tú, eliges si se lo queda otra de las personas que lo cuidan o se borra para todas.
 
 ## Tus derechos
 
