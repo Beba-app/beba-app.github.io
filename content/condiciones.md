@@ -42,7 +42,7 @@ Respondemos de los daños que causemos en los casos que marca la ley. Nada de lo
 
 ## Dejar de usarla
 
-Puedes dejar de usar Beba cuando quieras y eliminar tu cuenta desde la app, en Ajustes, «Mi cuenta». Si algún día cerramos el servicio, te avisaremos con tiempo para que puedas pedir una copia de tus datos.
+Puedes dejar de usar Beba cuando quieras y eliminar tu cuenta desde la app, en Ajustes, «Eliminar cuenta». Si algún día cerramos el servicio, te avisaremos con tiempo para que puedas pedir una copia de tus datos.
 
 ## Cambios y ley aplicable
 
