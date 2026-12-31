@@ -8,7 +8,7 @@ import pathlib
 import re
 import shutil
 
-OWNER = "[RESPONSABLE]"
+OWNER = "Diego Martínez Gilabert"
 EMAIL = "hola.bebaapp@gmail.com"
 URL = "https://beba-app.github.io"
 
