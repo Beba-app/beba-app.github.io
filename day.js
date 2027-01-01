@@ -12,9 +12,12 @@ bottle:'M5 10h14M12 2v2M12 4a5 5 0 0 1 5 5v11a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-11
 nursing:'M9.2 5.2a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0M4 20.5v-3a8 7 0 0 1 16 0v3M7.6 15.3a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0M8 20.5h4.5a3.8 3.8 0 0 0 3.7-3.8',
 solids:'M19 3v12h-5c-.023-3.681.184-7.406 5-12m0 12v6h-1v-3m-10-14v17m-3-17v3a3 3 0 1 0 6 0v-3',
 diaper:'M3 8.323c0-.579 0-.868.044-1.11a2.7 2.7 0 0 1 2.17-2.169c.239-.044.529-.044 1.109-.044h11.353c.579 0 .868 0 1.11.044a2.7 2.7 0 0 1 2.169 2.17c.044.24.044.53.044 1.11v2.676a9 9 0 0 1-18 0l.001-2.677M17 9h4M3 9h4M14.25 19.7v-1.4a6.3 6.3 0 0 1 6.3-6.3M9.75 19.7v-1.4a6.3 6.3 0 0 0-6.3-6.3',
+waking:'M7 18a4.6 4.4 0 0 1 0-9a5 4.5 0 0 1 11 2h1a3.5 3.5 0 0 1 0 7h-1M13 14l-2 4l3 0l-2 4',
 bath:'M4 12h16a1 1 0 0 1 1 1v3a4 4 0 0 1-4 4h-10a4 4 0 0 1-4-4v-3a1 1 0 0 1 1-1M6 12v-7a2 2 0 0 1 2-2h3v2.25M4 21l1-1.5M20 21l-1-1.5'};
-const COLOR={sun:'#b9501c',bed:'#b9501c',nap:'#5b54d6',bottle:'#1f7f58',nursing:'#1f7f58',solids:'#1f7f58',diaper:'#c0219a',bath:'#1b7fae'};
-const BUTTONS={bottle:'Biberón',nursing:'Pecho',solids:'Sólidos',diaper:'Pañal',bath:'Baño'};
+const COLOR={sun:'#b9501c',bed:'#b9501c',nap:'#5b54d6',bottle:'#1f7f58',nursing:'#1f7f58',solids:'#1f7f58',diaper:'#c0219a',bath:'#1b7fae',waking:'#c8452c'};
+// Day and night, like the app's quick buttons
+const DAY={bottle:'Biberón',nursing:'Pecho',solids:'Sólidos',diaper:'Pañal',bath:'Baño'};
+const NIGHT={bottle:'Biberón',nursing:'Pecho',diaper:'Pañal',waking:'Despertar',sun:'Buenos días'};
 const events=[['bath',-4.5],['nursing',5.9],['bottle',7+40/60],['diaper',9],['solids',12.5],['nursing',13.1],['diaper',15.7],['solids',17.1],['bath',19.6],['bottle',20.1]].map(([k,t])=>({k,t}));
 
 const icon=(k,w=1.8)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[k]}"/></svg>`;
@@ -35,8 +38,8 @@ const marker=(k,f,o={})=>{const[x,y]=at(f,o.r);return`<g transform="translate(${
 const ends=(a,b)=>`<text x="${at(0)[0]}" y="294">${a}</text><text x="${at(1)[0]}" y="294">${b}</text>`;
 const svg=$('.ring svg');
 svg.innerHTML=`<g class="cyc" id="dia"><path d="${arc(0,1)}" stroke="#ffffff73" stroke-width="20" fill="none" stroke-linecap="round"/><path id="paso" stroke="#ffc27a" stroke-opacity=".9" stroke-width="20" fill="none" stroke-linecap="round"/>${NAPS.map((n,i)=>`<path id="siesta${i}" stroke="#6a62d9" stroke-width="20" fill="none" stroke-linecap="round"/>`).join('')}<circle id="ahora" r="7" fill="#fff" stroke="#f4a47c" stroke-width="5"/><g id="marcas">${marker('sun',0,{on:1})}${marker('bed',1,{on:1,soon:1})}${NAPS.map((n,i)=>marker('nap',dayF((n[0]+n[1])/2),{id:`data-nap="${i}"`,soon:i})).join('')}${events.map((e,i)=>marker(e.k,dayF(e.t),{id:`data-i="${i}"`})).join('')}</g>${ends('07:10','20:30')}</g>
-<g class="cyc" id="noche"><path d="${arc(0,1)}" stroke="#39407a" stroke-opacity=".75" stroke-width="20" fill="none" stroke-linecap="round"/><path id="pasoN" stroke="#7d86dd" stroke-width="20" fill="none" stroke-linecap="round"/><circle id="ahoraN" r="7" fill="#fff" stroke="#a9b0f5" stroke-width="5"/>${marker('bed',0,{on:1,dark:1})}${marker('sun',1,{on:1,dark:1,soon:1})}${ends('20:30','07:10')}</g>`;
-$('.btns').innerHTML=Object.entries(BUTTONS).map(([k,n])=>`<button type="button" data-k="${k}" style="--c:${COLOR[k]}"><i>${icon(k,1.5)}</i><b>${n}</b><small></small></button>`).join('');
+<g class="cyc" id="noche"><path d="${arc(0,1)}" stroke="#39407a" stroke-opacity=".75" stroke-width="20" fill="none" stroke-linecap="round"/><path id="pasoN" stroke="#7d86dd" stroke-width="20" fill="none" stroke-linecap="round"/><circle id="ahoraN" r="7" fill="#fff" stroke="#a9b0f5" stroke-width="5"/>${marker('bed',0,{on:1,dark:1})}${marker('sun',1,{on:1,dark:1,soon:1})}<g id="marcasN"></g>${ends('20:30','07:10')}</g>`;
+const buttons=list=>$('.btns').innerHTML=Object.entries(list).map(([k,n])=>`<button type="button" data-k="${k}" style="--c:${COLOR[k]}"><i>${icon(k,1.5)}</i><b>${n}</b><small></small></button>`).join('');
 
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 $('.stars').innerHTML=Array.from({length:90},()=>{const s=1+rnd()*2;return`<i style="left:${rnd()*100}%;top:${rnd()*100}%;width:${s}px;height:${s}px;animation-delay:${-rnd()*9}s"></i>`}).join('');
@@ -44,7 +47,7 @@ $('.clouds').innerHTML=[[4,62,300,.8],[58,12,230,.65],[74,70,340,.85],[33,30,150
 
 const words=[...document.querySelectorAll('.words>*')],mid=$('.mid').children,stage=$('.stage'),skyEl=$('.sky'),sun=$('.sun'),moon=$('.moon');
 const day=$('.day'),header=$('header'),cue=$('.cue');
-let hour=0,tried=false;
+let hour=0,tried=false,shown;
 const draw=(h,step)=>{
  hour=h;
  const night=h>=BED,nap=NAPS.findIndex(n=>h>=n[0]&&h<n[1]),[pt,pb]=sky(PAGE,h),[at0,ab]=sky(APP,h),set=(k,v)=>root.style.setProperty(k,v);
@@ -53,10 +56,11 @@ const draw=(h,step)=>{
  set('--ink',light?'#fbfaff':'#14203a');set('--cue',light?'#14203a':'#fff');set('--app',appLight?'#fff':'#1f2333');
  const glassLight=innerWidth<=820?light:appLight;set('--glass',glassLight?'#14172a66':'#ffffff8c');
  stage.classList.toggle('dusk',h>19);
+ const list=night?NIGHT:DAY;if(shown!==list){shown=list;buttons(list)}
  // The sun crosses the sky; then Beba's moon rises
  const wide=innerWidth>820,path=f=>wide?[innerWidth*(.44+.5*f),innerHeight*(.98-.9*Math.sin(Math.PI*f))]:[innerWidth*(.02+.84*f),innerHeight*(.75-.4*Math.sin(Math.PI*f))];
  const sf=(h-6.2)/13.4,[sx,sy]=path(sf);sun.style.transform=`translate(${sx}px,${sy}px)`;sun.style.opacity=Math.max(0,Math.min(.9,(19.6-h)*2));
- const rest=day.getBoundingClientRect().bottom<innerHeight-2;header.classList.toggle('gone',rest);
+ const rest=scrollY>day.offsetTop+day.offsetHeight-$('.pin').offsetHeight+2;header.classList.toggle('gone',rest);
  moon.style.transform=`translate(${innerWidth*.3}px,${innerHeight*(.5-.38*dark)}px)`;moon.style.opacity=wide&&!rest?dark*.95:0;
  // Ring
  $('#dia').style.opacity=night?0:1;$('#noche').style.opacity=night?1:0;
@@ -65,7 +69,7 @@ const draw=(h,step)=>{
   const f=Math.max(0,dayF(h)),[x,y]=at(f);$('#paso').setAttribute('d',arc(0,f));$('#ahora').setAttribute('transform',`translate(${x} ${y})`);
   NAPS.forEach((n,i)=>{const p=$('#siesta'+i),known=i===0,ahead=h<n[0];p.style.display=ahead&&(i===1&&h<11.1)?'none':'';p.style.opacity=ahead?.45:1;p.setAttribute('d',arc(dayF(n[0]),dayF(ahead?n[1]:Math.min(h,n[1]))));
    const m=$(`[data-nap="${i}"]`);m.classList.toggle('on',known||h>=11.1);$('circle',m).setAttribute('stroke-dasharray',ahead?'3.5 3':'none')});
-  svg.querySelectorAll('[data-i]').forEach(g=>{const e=events[g.dataset.i];g.classList.toggle('on',e.t>=WAKE&&h>=e.t)});
+  $('#marcas').querySelectorAll('[data-i]').forEach(g=>{const e=events[g.dataset.i];g.classList.toggle('on',e.t>=WAKE&&h>=e.t)});
  }
  const ended=NAPS.filter(n=>h>=n[1]).pop(),awake=h-(ended?ended[1]:WAKE),next=NAPS.find(n=>h<n[0]),mins=x=>Math.round(x*60)/60;
  const t=night?['Durmiendo',span(h-BED),'Despertará entre 06:55 y 07:25','']
@@ -81,7 +85,8 @@ const draw=(h,step)=>{
  words.forEach((w,i)=>{const d=step-i,o=Math.max(0,Math.min(1,(.46-Math.abs(d))/.12));w.style.opacity=o;w.style.visibility=o?'visible':'hidden';w.style.transform=`translateY(${-d*60}px)`});
 };
 const last=STEPS.length-1;
-const place=()=>{const r=day.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))*last,i=Math.min(last-1,p|0),f=p-i;
+const pin=$('.pin'),track=()=>day.offsetHeight-pin.offsetHeight;
+const place=()=>{const p=Math.min(1,Math.max(0,(scrollY-day.offsetTop)/track()))*last,i=Math.min(last-1,p|0),f=p-i;
  const e=Math.max(0,Math.min(1,(f-.22)/.56)),ease=e*e*(3-2*e);return[STEPS[i]+(STEPS[i+1]-STEPS[i])*ease,p]};
 let queued=false,rising=!still&&scrollY<40;
 const update=()=>{queued=false;if(!rising)draw(...place())};
@@ -90,14 +95,26 @@ addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
 if(rising){const t0=performance.now(),rise=t=>{if(!rising)return;const p=Math.min(1,Math.max(0,(t-t0)/2200)),e=1-(1-p)**3;draw(WAKE+(STEPS[0]-WAKE)*e,0);p<1?requestAnimationFrame(rise):rising=false};draw(WAKE,0);requestAnimationFrame(rise)}else update();
 
 // The arrow goes to the next moment and, once the day ends, to what follows
-cue.addEventListener('click',()=>{const next=Math.floor(place()[1]+.05)+1,top=day.offsetTop;
- scrollTo({top:next>last?top+day.offsetHeight:top+(day.offsetHeight-innerHeight)*next/last,behavior:still?'auto':'smooth'})});
+const go=i=>scrollTo({top:day.offsetTop+(i>last?day.offsetHeight:track()*i/last),behavior:still?'auto':'smooth'});
+cue.addEventListener('click',()=>go(Math.floor(place()[1]+.05)+1));
+// On touch screens any swipe over the day, short or slow, moves exactly one moment.
+// CSS scroll snapping takes care of coming back up from the rest of the page
+{let y=null,x=0,to=0,when=0;day.style.touchAction='pan-x pinch-zoom';
+ day.addEventListener('touchstart',e=>{y=e.touches.length===1?e.touches[0].clientY:null;x=e.touches[0].clientX},{passive:true});
+ day.addEventListener('touchmove',e=>{if(y===null)return;if(e.touches.length>1){y=null;return}const d=y-e.touches[0].clientY;
+  if(Math.abs(d)<24||Math.abs(d)<Math.abs(x-e.touches[0].clientX))return;y=null;
+  const now=performance.now(),next=(now-when<500?to:Math.round(place()[1]))+Math.sign(d);if(next<0||next>last+1)return;to=next;when=now;go(to)},{passive:true})}
+// With a mouse or keyboard, finish the move in the direction it was going
+if(!matchMedia('(pointer:coarse)').matches){let from=scrollY,timer;
+ addEventListener('scroll',()=>{clearTimeout(timer);timer=setTimeout(()=>{const at=(scrollY-day.offsetTop)/track()*last,down=scrollY>from;from=scrollY;
+  if(at>last+.02||Math.abs(at-Math.round(at))<.01)return;go(down?Math.ceil(at-.06):Math.floor(at+.06))},150)},{passive:true})}
 
 // Logging works: it shows on the ring at the page's current hour
 $('.btns').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;tried=true;const k=b.dataset.k,night=hour>=BED;
+ if(k==='sun'){$('.dawn').scrollIntoView({behavior:still?'auto':'smooth',block:'end'});return}
  events.push({k,t:hour});
- if(!night){const clash=events.slice(0,-1).some(e=>Math.abs(e.t-hour)<.55);const tmp=document.createElementNS('http://www.w3.org/2000/svg','g');tmp.innerHTML=marker(k,dayF(hour),{id:`data-i="${events.length-1}"`,r:clash?164:130});$('#marcas').append(tmp);tmp.getBoundingClientRect()}
- b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');$('[role=status]').textContent=`${BUTTONS[k]}, apuntado a las ${clock(hour)}`;draw(...place())});
+ {const clash=events.slice(0,-1).some(e=>Math.abs(e.t-hour)<(night?.4:.55));const tmp=document.createElementNS('http://www.w3.org/2000/svg','g');tmp.innerHTML=marker(k,(night?nightF:dayF)(hour),{on:night,dark:night,id:`data-i="${events.length-1}"`,r:clash?164:130});$(night?'#marcasN':'#marcas').append(tmp);tmp.getBoundingClientRect()}
+ b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');$('[role=status]').textContent=`${shown[k]}, apuntado a las ${clock(hour)}`;draw(...place())});
 
 // Two months of nights, made up. Each digit is that night's wakings
 const MONTHS=[['Noviembre',6,'221212312120212213121212112221'],['Diciembre',1,'2110211011201001010010100100100']];
