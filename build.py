@@ -50,7 +50,7 @@ def page(title, description, slug, body, css="style.css"):
 
 def markdown(text):
     """Headings, lists and paragraphs: all the legal texts use."""
-    text = text.replace("{{owner}}", OWNER).replace("{{email}}", EMAIL)
+    text = text.replace("{{owner}}", OWNER)
     blocks = []
     for block in re.split(r"\n\s*\n", text.strip()):
         block = html.escape(block, quote=False)
@@ -64,7 +64,7 @@ def markdown(text):
             blocks.append(f"<ol>{items}</ol>")
         else:
             blocks.append(f"<p>{block}</p>")
-    return "\n".join(blocks)
+    return "\n".join(blocks).replace("{{email}}", f'<a href="mailto:{EMAIL}">{EMAIL}</a>')
 
 
 def main():

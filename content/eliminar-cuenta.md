@@ -10,7 +10,7 @@ Se borra al momento y no se puede recuperar.
 
 ## Si ya no tienes la app
 
-Escribe a {{email}} desde el correo de tu cuenta y pide que la eliminemos. Lo haremos en el plazo máximo de un mes.
+Escribe a {{email}} desde el correo de tu cuenta, con el asunto «Eliminar mi cuenta». Lo haremos en el plazo máximo de un mes.
 
 ## Qué se borra
 
