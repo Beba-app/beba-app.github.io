@@ -26,7 +26,7 @@ FOOTER = (
 )
 
 
-def page(title, description, slug, body):
+def page(title, description, slug, body, css="style.css"):
     return f"""<!doctype html>
 <html lang="es">
 <head>
@@ -38,11 +38,10 @@ def page(title, description, slug, body):
 <meta property="og:description" content="{description}">
 <link rel="canonical" href="{URL}/{slug}">
 <link rel="icon" href="assets/icon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="{css}">
 </head>
 <body>
 {body}
-{FOOTER}
 </body>
 </html>
 """
@@ -70,17 +69,19 @@ def markdown(text):
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / "assets", OUT / "assets")
-    shutil.copy(ROOT / "style.css", OUT)
+    for name in ("style.css", "home.css", "day.js"):
+        shutil.copy(ROOT / name, OUT)
     home = (ROOT / "content/index.html").read_text("utf-8")
     description = "Apunta siestas, tomas y pañales, y descubre cuándo le toca dormir."
     (OUT / "index.html").write_text(
-        page("Beba: el día de tu bebé, de un vistazo", description, "", home), "utf-8")
+        page("Beba: el día de tu bebé, de un vistazo", description, "", home, "home.css"), "utf-8")
     for slug, title in PAGES.items():
         body = (
             '<header class="top"><div class="wrap"><a href="./">'
             '<img src="assets/wordmark.svg" alt="Beba, inicio"></a></div></header>'
             f'<main class="wrap doc"><h1>{title}</h1>'
             f'{markdown((ROOT / "content" / f"{slug}.md").read_text("utf-8"))}</main>'
+            f'{FOOTER}'
         )
         (OUT / f"{slug}.html").write_text(
             page(f"{title} · Beba", f"{title} de Beba." if slug != "eliminar-cuenta" else "Cómo eliminar tu cuenta de Beba y tus datos.", f"{slug}.html", body), "utf-8")

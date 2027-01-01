@@ -1,26 +1,53 @@
+<script>document.documentElement.classList.add("js")</script>
+<div class="sky" aria-hidden="true"><div class="stars"></div><div class="sun"></div><svg class="moon" viewBox="27 32 54 51"><path transform="rotate(-24 54 55.44)" d="M32.4 48.96A21.6 21.6 0 1 0 75.6 48.96C73.44 56.88 65.52 61.2 54 61.2S34.56 56.88 32.4 48.96Z" fill="#FFF6EC" stroke="#FFF6EC" stroke-width="2.16" stroke-linejoin="round"/><circle cx="51.12" cy="45.72" r="10.44" fill="#FFC9A8"/></svg><div class="clouds"></div></div>
+
+<header><a href="#inicio" aria-label="Beba"><svg class="word" viewBox="3 13 202 72" role="img" aria-label="Beba"><g fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18V62a18 18 0 1 0 18-18"/><path d="M60 62h36a18 18 0 1 0-5.3 12.7"/><path d="M112 18V62a18 18 0 1 0 18-18"/><circle cx="182" cy="62" r="18"/><path d="M200 44V80"/></g><g fill="#F4A47C"><circle cx="26" cy="62" r="7.5"/><circle cx="130" cy="62" r="7.5"/></g></svg></a><span class="soon">Próximamente en Google Play</span></header>
+
 <main>
-<section class="hero"><div class="wrap">
-<div>
-<img class="word" src="assets/wordmark.svg" alt="Beba">
-<h1>El día de tu bebé, de un vistazo</h1>
-<p>Apunta siestas, tomas y pañales, y descubre cuándo le tocará dormir.</p>
-<span class="soon">Próximamente en Google Play</span>
+<section class="day" id="inicio"><div class="pin">
+<div class="words">
+<article><h1>¿Y ahora qué le&nbsp;toca?</h1><p>¿Será sueño? ¿Será hambre? Beba lleva la cuenta de su día y te dice cuándo le tocará dormir, para que no tengas que adivinarlo.</p></article>
+<article><h2>Apúntalo con una&nbsp;mano</h2><p>La otra la tienes ocupada. Un toque para el biberón, otro para el pañal, y a otra cosa. Si no hay cobertura, se guarda igual.</p><p class="hint try">Prueba: toca un botón</p></article>
+<article><h2>Se ha dormido. Shhh</h2><p>Toca «Siesta» y suelta el móvil. Beba calcula hasta cuándo dormirá, más o menos. Cuando abra los ojos, lo apuntas desde la notificación.</p></article>
+<article><h2>¿Da tiempo a ir al&nbsp;parque?</h2><p>Beba aprende de sus días y calcula cuándo vendrá la próxima siesta. Tú decides si salís ya o mejor después.</p></article>
+<article><h2>«¿Ha merendado ya?»</h2><p>No hace falta preguntar. Quien cuida contigo lo ve todo en su móvil y apunta lo suyo: tu pareja, los abuelos o quien se quede hoy.</p></article>
+<article><h2>Por fin, a&nbsp;dormir</h2><p>Él y, con suerte, tú. Si se despierta de madrugada, lo apuntas sin encender la luz y sin hacer cuentas por la mañana.</p></article>
 </div>
-<img class="phone" src="assets/inicio.webp" width="824" height="1784" alt="Inicio de Beba: el día en un círculo y cuánto falta para la próxima siesta">
+<div class="stage">
+<div class="phone">
+<div class="bar"><span class="who"><i>L</i><span><b>Leo</b><small>8 meses, 12 días</small></span></span><time></time></div>
+<div class="ring"><svg viewBox="0 0 320 312" aria-hidden="true"></svg><div class="mid" aria-hidden="true"><span></span><strong></strong><span></span><em></em></div></div>
+<div class="tray"><div class="btns" role="group" aria-label="Prueba a apuntar algo"></div>
+<div class="note nap" aria-hidden="true"><small>Beba</small><b>Siesta en curso</b><span>Desde las 10:00 · hasta las 11:05 aprox.</span><i><u></u></i><strong>Se ha despertado</strong></div>
+<div class="note ask" aria-hidden="true"><p>¿Ha merendado ya?</p><p>Sí, míralo en Beba</p></div>
+</div>
+</div></div>
+<button class="cue" type="button"><span>Baja y pasa el día con Leo</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+<p class="sr" role="status"></p>
 </div></section>
-<div class="wrap">
-<section class="row flip">
-<div><h2>Apuntar cuesta un toque</h2><p>Sueño, comida, pañales, baños y medicinas, todo en el mismo sitio. También puedes hacerlo sin conexión.</p></div>
-<img class="phone" src="assets/registrar.webp" width="824" height="1049" loading="lazy" alt="Menú para elegir qué registrar">
-</section>
-<section class="row">
-<div><h2>Entiende su ritmo</h2><p>Mira cómo cambian sus noches y sus siestas de un mes a otro, explicado con palabras sencillas.</p></div>
-<img class="phone" src="assets/ritmo.webp" width="824" height="1784" loading="lazy" alt="Resumen del mes: se despierta menos por la noche">
-</section>
-<section class="trust">
-<h2>Lo cuidáis entre todos</h2>
-<p>Invita a quien también cuida del bebé y veréis lo mismo, cada cual en su móvil.</p>
-<p>Sin anuncios, y no vendemos tus datos. Beba no sustituye a tu pediatra: las horas de sueño son estimaciones.</p>
-</section>
-</div>
+
+<section class="rhythm night"><div class="wrap">
+<div><h2>¿Duerme mejor o me lo parece a&nbsp;mí?</h2><p>Con tanto sueño acumulado, cuesta saberlo. Beba compara este mes con el anterior y te lo dice con una frase, sin gráficas que descifrar.</p>
+<blockquote>Se despierta menos por la noche<span>0,6 veces por noche. Antes, 1,6.</span></blockquote></div>
+<div class="months"></div>
+</div></section>
+
+<section class="memories night"><div class="wrap">
+<div class="intro"><h2>Y entre siesta y siesta, crece</h2><p>El primer diente, la primera vez que ve el mar, la cara que puso con el aguacate. Guárdalo con su foto, y Beba apunta la edad que tenía.</p></div>
+<div class="cards">
+<figure><svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#F7B79A"/><circle cx="160" cy="36" r="58" fill="#FBCBB2"/><path d="M62 66c14-12 27-2 38-2s24-10 38 2c16 14 9 42 2 58-5 13-6 42-16 42-11 0-9-34-24-34s-13 34-24 34c-10 0-11-29-16-42-7-16-14-44 2-58Z" fill="#FFF9F2"/><path d="M76 82c5-6 11-7 16-5" fill="none" stroke="#F3D9C8" stroke-width="6" stroke-linecap="round"/></svg><figcaption><b>Primer diente</b>6 meses y 20 días</figcaption></figure>
+<figure><svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#A9D6EC"/><circle cx="142" cy="62" r="26" fill="#FFF1C9"/><path d="M0 104q25-12 50 0t50 0 50 0 50 0V200H0Z" fill="#4E93BE"/><path d="M0 130q25-12 50 0t50 0 50 0 50 0V200H0Z" fill="#33719F"/><path d="M0 200V172q90-34 200-6V200Z" fill="#F3DDB4"/><path d="M58 112h46l-8 16H68Z" fill="#FFF9F2"/><path d="M80 62v46M80 64l26 38H80Z" fill="#F4A47C" stroke="#FFF9F2" stroke-width="3"/></svg><figcaption><b>Ve el mar</b>4 meses y 3 días</figcaption></figure>
+<figure><svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#F4E3B8"/><ellipse cx="100" cy="176" rx="66" ry="10" fill="#E3CC95"/><path d="M100 26c24 0 28 34 40 62 16 38-4 84-40 84s-56-46-40-84c12-28 16-62 40-62Z" fill="#3F6B45"/><path d="M100 38c18 0 21 30 32 56 13 32-3 68-32 68s-45-36-32-68c11-26 14-56 32-56Z" fill="#DCE79A"/><circle cx="100" cy="122" r="24" fill="#9A6238"/><circle cx="92" cy="114" r="7" fill="#B98259"/></svg><figcaption><b>Prueba el aguacate</b>7 meses y 1 día</figcaption></figure>
+</div></div></section>
+
+<section class="trust night"><div class="wrap">
+<h2>Lo de tu bebé es vuestro</h2>
+<dl><div><dt>Sin anuncios</dt><dd>Bastante ruido hay ya en casa.</dd></div><div><dt>No vendemos tus datos</dt><dd>Solo los ve quien tú invites y los servicios que hacen funcionar la app.</dd></div><div><dt>Te vas cuando quieras</dt><dd>Borras la cuenta desde la propia app, sin pedir permiso a nadie.</dd></div></dl>
+<p>Las horas de sueño son estimaciones, no consejos médicos. Si algo te preocupa, habla con su pediatra.</p>
+</div></section>
+
+<section class="dawn"><div class="wrap"><svg viewBox="27 32 54 51" aria-hidden="true"><path transform="rotate(-24 54 55.44)" d="M32.4 48.96A21.6 21.6 0 1 0 75.6 48.96C73.44 56.88 65.52 61.2 54 61.2S34.56 56.88 32.4 48.96Z" fill="#FFF6EC" stroke="#FFF6EC" stroke-width="2.16" stroke-linejoin="round"/><circle cx="51.12" cy="45.72" r="10.44" fill="#FFC9A8"/></svg>
+<h2>Y mañana, vuelta a&nbsp;empezar</h2><p>Pero con una cosa menos en la cabeza.</p><span class="cta">Próximamente en Google Play</span></div>
+<footer><div class="wrap"><a href="privacidad.html">Política de privacidad</a><a href="condiciones.html">Condiciones de uso</a><a href="eliminar-cuenta.html">Eliminar tu cuenta</a></div></footer></section>
 </main>
+<script src="day.js"></script>
