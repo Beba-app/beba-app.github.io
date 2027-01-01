@@ -16,6 +16,8 @@ Beba guarda información sobre tu bebé, y eso merece cuidado. Aquí te contamos
 - Datos técnicos: al conectarse, los servidores registran la dirección IP, la hora y los errores. También guardamos qué versión de la app usas en cada móvil y cuándo la abriste por última vez.
 - Errores de la app: si algo falla, recibimos qué ha fallado, la versión, el modelo de móvil y su sistema, los últimos pasos de la app y un identificador de tu cuenta, para poder ayudarte. No incluye tu correo, los nombres ni lo que apuntas.
 
+Si traes registros de otra app, leemos en nuestro servidor el archivo que elijas, copiamos sus registros al diario de tu bebé y no guardamos el archivo.
+
 No pedimos tu ubicación. No hay anuncios ni herramientas de publicidad. Tampoco vendemos tus datos.
 
 ## Para qué los usamos
@@ -52,7 +54,7 @@ Si compartes el cuidado de un bebé que ha dado de alta otra persona, al elimina
 
 ## Tus derechos
 
-Puedes pedirnos una copia de tus datos, corregirlos, borrarlos, llevártelos a otro servicio, oponerte a que los usemos o limitar su uso. También puedes retirar tu consentimiento. Escribe a {{email}} y te contestaremos en un mes como máximo.
+Puedes pedirnos una copia de tus datos, corregirlos, borrarlos, llevártelos a otro servicio, oponerte a que los usemos o limitar su uso. También puedes retirar tu consentimiento. Los registros y las vacunas los puedes descargar tú en Ajustes, «Descargar los registros». Para lo demás, escribe a {{email}} y te contestaremos en un mes como máximo.
 
 Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos en www.aepd.es.
 
