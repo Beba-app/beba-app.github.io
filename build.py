@@ -32,6 +32,7 @@ def page(title, description, slug, body, css="style.css"):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="479XYidndDg1qA_U0TY03eyG1EVJGnmpia5OXerX_SY">
 <title>{title}</title>
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
