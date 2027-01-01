@@ -10,7 +10,7 @@ Beba guarda información sobre tu bebé, y eso merece cuidado. Aquí te contamos
 
 - Tu cuenta: tu correo y tu contraseña, que se guarda cifrada y no podemos leer. Si entras con Google, recibimos tu nombre, tu correo y tu foto de perfil, nunca tu contraseña.
 - Tu bebé: nombre, fecha de nacimiento, foto y, si lo indicas, si es niña o niño.
-- Lo que apuntas: sueño, tomas y comidas, pañales, baños, medicinas, vacunas, alérgenos que va probando, temperatura, peso y medidas, con sus notas. Parte de esto son datos de salud.
+- Lo que apuntas: sueño, tomas y comidas, pañales, baños, medicinas, vacunas, temperatura, peso y medidas, con sus notas. Parte de esto son datos de salud.
 - Tus recuerdos: fotos, vídeos, títulos, textos y fechas.
 - Quién lo cuida: tu nombre y, si los añades, tu foto de perfil y tu rol con el bebé, como «mamá» o «tío», que ven las demás personas que lo cuidan. También quién ha apuntado cada cosa.
 - Datos técnicos: al conectarse, los servidores registran la dirección IP, la hora y los errores. También guardamos qué versión de la app usas en cada móvil y cuándo la abriste por última vez.
