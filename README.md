@@ -13,9 +13,9 @@ Every push to `main` publishes the site.
 
 ## Editing
 
-- `content/index.html`: landing page.
+- `content/index.html`, `home.css` and `day.js`: landing page. Scrolling moves a made-up day forward. The phone is drawn in code with the app's colors and measurements, so update `day.js` when the app's home screen changes. `STEPS` has the hour of each text.
 - `content/privacidad.md` and `content/condiciones.md`: the same files as in the app (`app/assets/legal/`). Change both places at once.
 - `content/eliminar-cuenta.md`: how to delete an account, linked from the Google Play listing.
 - `OWNER` and `EMAIL` in `build.py`: who is responsible for the data, and the contact address.
 
-Screenshots in `assets/` must only show made-up babies. No cookies, analytics or third-party requests: the font (Nunito, [SIL Open Font License](assets/OFL.txt)) is served from here.
+Everything shown must come from made-up babies. No cookies, analytics or third-party requests: the font (Nunito, [SIL Open Font License](assets/OFL.txt)) is served from here.
