@@ -16,7 +16,7 @@ Beba guarda información sobre tu bebé, y eso merece cuidado. Aquí te contamos
 - Datos técnicos: al conectarse, los servidores registran la dirección IP, la hora y los errores. También guardamos qué versión de la app usas en cada móvil y cuándo la abriste por última vez.
 - Errores de la app: si algo falla, recibimos qué ha fallado, la versión, el modelo de móvil y su sistema, los últimos pasos de la app y un identificador de tu cuenta, para poder ayudarte. No incluye tu correo, los nombres ni lo que apuntas.
 
-Si traes registros de otra app, leemos en nuestro servidor el archivo que elijas, copiamos sus registros al diario de tu bebé y no guardamos el archivo.
+Si traes registros de otra app, leemos en nuestro servidor el archivo que elijas, copiamos sus registros al diario de tu bebé y no guardamos el archivo. Si aún no podemos traerlos de la tuya y nos dices cuál es, guardamos su nombre con tu cuenta para decidir cuál añadir.
 
 No pedimos tu ubicación. No hay anuncios ni herramientas de publicidad. Tampoco vendemos tus datos.
 
