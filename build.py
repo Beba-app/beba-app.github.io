@@ -75,7 +75,7 @@ def main():
     home = (ROOT / "content/index.html").read_text("utf-8")
     description = "Apunta siestas, tomas y pañales, y descubre cuándo le toca dormir."
     (OUT / "index.html").write_text(
-        page("Beba: el día de tu bebé, de un vistazo", description, "", home, "home.css"), "utf-8")
+        page("Beba: entiende el ritmo de tu bebé", description, "", home, "home.css"), "utf-8")
     for slug, title in PAGES.items():
         body = (
             '<header class="top"><div class="wrap"><a href="./">'
