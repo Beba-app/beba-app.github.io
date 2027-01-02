@@ -25,7 +25,7 @@ Escribe a {{email}} desde el correo de tu cuenta, con el asunto «Eliminar mi cu
 
 ## Borrar solo algunos datos
 
-No hace falta eliminar la cuenta. Para borrar un registro, como una siesta, una toma o una medicina:
+No hace falta eliminar la cuenta. Para borrar un registro, como una siesta, una toma o un pañal:
 
 1. Abre Histórico y busca el día.
 2. Toca el registro.
