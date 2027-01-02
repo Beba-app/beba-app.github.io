@@ -14,7 +14,7 @@ Every push to `main` publishes the site.
 ## Editing
 
 - `content/index.html`, `home.css` and `day.js`: landing page. Scrolling moves a made-up day forward. The phone is drawn in code with the app's colors and measurements, so update `day.js` when the app's home screen changes. `STEPS` has the hour of each text.
-- `content/privacidad.md` and `content/condiciones.md`: the same files as in the app (`app/assets/legal/`). Change both places at once.
+- `content/privacidad.md` and `content/condiciones.md`: the same files as in the Google Play version of the app. Change both places at once.
 - `content/eliminar-cuenta.md`: how to delete an account, linked from the Google Play listing.
 - `google-site-verification` in `build.py`: proves to Google that the site is ours. Keep it, or Google sign-in loses the verified name and logo of Beba.
 - `OWNER` and `EMAIL` in `build.py`: who is responsible for the data, and the contact address.

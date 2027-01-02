@@ -1,4 +1,4 @@
-Última actualización: 30 de diciembre de 2026
+Última actualización: 2 de enero de 2027
 
 Estas son las condiciones para usar Beba. Al usar la app, las aceptas.
 
@@ -11,7 +11,6 @@ Es un diario para apuntar el día a día de tu bebé y guardar sus recuerdos. Ta
 - Beba no es un producto sanitario y no da consejo médico.
 - Las horas de sueño son estimaciones y pueden fallar.
 - Los percentiles son una referencia, no un diagnóstico.
-- Los tiempos entre dosis de medicinas salen de lo que tú apuntas. Sigue siempre lo que te hayan indicado tu pediatra y el prospecto.
 - Los avisos pueden llegar tarde o no llegar. No dependas de ellos para nada importante.
 
 Si te preocupa la salud de tu bebé, consulta con su pediatra. En una emergencia, llama al 112.
