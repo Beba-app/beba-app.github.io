@@ -1,4 +1,4 @@
-Última actualización: 1 de enero de 2027
+Última actualización: 2 de enero de 2027
 
 Beba guarda información sobre tu bebé, y eso merece cuidado. Aquí te contamos qué guardamos, para qué, quién puede verlo y qué puedes pedirnos.
 
@@ -10,7 +10,7 @@ Beba guarda información sobre tu bebé, y eso merece cuidado. Aquí te contamos
 
 - Tu cuenta: tu correo y tu contraseña, que se guarda cifrada y no podemos leer. Si entras con Google, recibimos tu nombre, tu correo y tu foto de perfil, nunca tu contraseña.
 - Tu bebé: nombre, fecha de nacimiento, foto y, si lo indicas, si es niña o niño.
-- Lo que apuntas: sueño, tomas y comidas, pañales, baños, medicinas, vacunas, temperatura, peso y medidas, con sus notas. Parte de esto son datos de salud.
+- Lo que apuntas: sueño, tomas y comidas, pañales, baños, temperatura, peso y medidas, con sus notas. Parte de esto son datos de salud.
 - Tus recuerdos: fotos, vídeos, títulos, textos y fechas.
 - Quién lo cuida: tu nombre y, si los añades, tu foto de perfil y tu rol con el bebé, como «mamá» o «tío», que ven las demás personas que lo cuidan. También quién ha apuntado cada cosa.
 - Datos técnicos: al conectarse, los servidores registran la dirección IP, la hora y los errores. También guardamos qué versión de la app usas en cada móvil y cuándo la abriste por última vez.
@@ -54,7 +54,7 @@ Si compartes el cuidado de un bebé que ha dado de alta otra persona, al elimina
 
 ## Tus derechos
 
-Puedes pedirnos una copia de tus datos, corregirlos, borrarlos, llevártelos a otro servicio, oponerte a que los usemos o limitar su uso. También puedes retirar tu consentimiento. Los registros y las vacunas los puedes descargar tú en Ajustes, «Descargar los registros». Para lo demás, escribe a {{email}} y te contestaremos en un mes como máximo.
+Puedes pedirnos una copia de tus datos, corregirlos, borrarlos, llevártelos a otro servicio, oponerte a que los usemos o limitar su uso. También puedes retirar tu consentimiento. Los registros los puedes descargar tú en Ajustes, «Descargar los registros». Para lo demás, escribe a {{email}} y te contestaremos en un mes como máximo.
 
 Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos en www.aepd.es.
 
